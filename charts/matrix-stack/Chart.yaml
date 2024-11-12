@@ -13,3 +13,7 @@ dependencies:
     version: "0.0.0-dev"
     repository: "file://../element-web"
     condition: element-web.enabled
+  - name: "synapse"
+    version: "0.0.0-dev"
+    repository: "file://../synapse"
+    condition: synapse.enabled
