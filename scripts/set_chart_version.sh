@@ -20,8 +20,6 @@ function set_chart_version() {
   echo "Setting version to $version for $chart_dir"
   yq -i '(.dependencies[] | select(.repository | test("file://"))).version="'"$version"'"' "$chart_dir/Chart.yaml"
   yq -i '.version="'"$version"'"' "$chart_dir/Chart.yaml"
-
-  helm dependency update --skip-refresh "$chart_dir"
 }
 
 [ ! -d "$chart_root" ] && echo "$chart_root must be a directory that exists" && exit 1
@@ -35,3 +33,5 @@ for subchart in "$chart_root"/*/; do
 done
 
 set_chart_version "$chart_root"/matrix-stack
+
+"$scripts_dir"/helm_dependency_update_recursive.sh
