@@ -4,9 +4,8 @@
 
 ## Values file containing minimal values for components that are enabled by default only
 
-global:
-  ess:
-    server_name: ess.localhost
+ess:
+  server_name: ess.localhost
 
 element-web:
   defaultMatrixServer:
