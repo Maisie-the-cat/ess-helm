@@ -3,7 +3,12 @@
   "properties": {
     "annotations": {
       "type": "object",
-      "additionalProperties": true
+      "additionalProperties": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
     },
     "host": {
       "type": "string"
@@ -16,9 +21,6 @@
     },
     "service": {
       "type": "object",
-      "required": [
-        "type"
-      ],
       "properties": {
         "type": {
           "type": "string",
