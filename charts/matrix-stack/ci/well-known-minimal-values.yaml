@@ -1,0 +1,14 @@
+# Copyright 2024 New Vector Ltd
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-Element-Commercial
+
+serverName: ess.localhost
+
+elementWeb:
+  enabled: false
+
+synapse:
+  enabled: false
+
+wellKnownDelegation:
+  enabled: true
