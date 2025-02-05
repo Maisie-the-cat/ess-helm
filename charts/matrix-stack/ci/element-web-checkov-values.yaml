@@ -4,6 +4,9 @@
 
 serverName: ess.localhost
 
+initSecrets:
+  enabled: false
+
 elementWeb:
   additional: {
     "default_server_config": {
