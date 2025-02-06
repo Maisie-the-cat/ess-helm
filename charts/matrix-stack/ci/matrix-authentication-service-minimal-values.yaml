@@ -39,7 +39,15 @@ matrixAuthenticationService:
   encryptionSecret:
     value: CHANGEME-ahohhohgiavee5Koh8ahwo
 
+  synapseSharedSecret:
+    value: CHANGEME-ooWo6jeidahhei3Hae0eer9U
+
   privateKeys:
+    rsa:
+      value: |
+        -----BEGIN RSA PRIVATE KEY-----
+        MIIEowIBAAKCAQEA6521bYjZ789034nLz+oXJyVWqgUdDmRlKxvTfHsBhFtGpOaAoGCCqGSM49AwEHoUQDQgAE6521bYjZ789034nLz+oXJyVWqgUdDmRlKxvTfHsBhFtGpOaAoGCCqGSM49
+        ------END RSA PRIVATE KEY-----
     ecdsaPrime256v1:
       value: |
         -----BEGIN EC PRIVATE KEY-----
@@ -57,11 +65,6 @@ matrixAuthenticationService:
        -----BEGIN EC PRIVATE KEY-----
         MHcCAQEEZFQZ789034nLz+oXJyVWqgUdDmRlKxvTfHsBhFtGpOaAoGCCqGSM49AwEHoUQDQgAE6521bYjZ789034nLz+oXJyVWqgUdDmRlKxvTfHsBhFtGpOaAoGCCqGSM49
         ------END EC PRIVATE KEY-----
-    rsa:
-      value: |
-        -----BEGIN RSA PRIVATE KEY-----
-        MIIEowIBAAKCAQEA6521bYjZ789034nLz+oXJyVWqgUdDmRlKxvTfHsBhFtGpOaAoGCCqGSM49AwEHoUQDQgAE6521bYjZ789034nLz+oXJyVWqgUdDmRlKxvTfHsBhFtGpOaAoGCCqGSM49
-        ------END RSA PRIVATE KEY-----
 
 synapse:
   enabled: false
