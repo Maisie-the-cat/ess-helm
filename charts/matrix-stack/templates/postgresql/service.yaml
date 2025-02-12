@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-Element-Commercial
 */ -}}
 
 {{- with $.Values.postgresql -}}
-{{- if .enabled -}}
+{{- if (include "element-io.postgresql.enabled" (dict "root" $)) }}
 apiVersion: v1
 kind: Service
 metadata:
@@ -21,6 +21,6 @@ spec:
     name: metrics
   type: ClusterIP
   selector:
-    app.kubernetes.io/instance: {{ $root.Release.Name }}-postgresql
+    app.kubernetes.io/instance: {{ $.Release.Name }}-postgresql
 {{- end -}}
 {{- end -}}
