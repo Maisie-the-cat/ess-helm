@@ -28,6 +28,7 @@ matrixRTC:
         portType: HostPort
     hostNetwork: true
     manualIP: 198.51.100.2
+    useStunToDiscoverPublicIP: false
 synapse:
   enabled: false
 wellKnownDelegation:
