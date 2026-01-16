@@ -4,5 +4,3 @@
 
 hookshot:
   enabled: true
-  ingress:
-    host: hookshot.ess.localhost
