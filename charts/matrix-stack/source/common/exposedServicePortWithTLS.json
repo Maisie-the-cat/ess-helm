@@ -1,0 +1,36 @@
+{
+  "type": "object",
+  "required": [
+    "enabled",
+    "portType",
+    "port"
+  ],
+  "properties": {
+    "enabled": {
+      "type": "boolean"
+    },
+    "annotations": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "portType": {
+      "type": "string",
+      "enum": [
+        "NodePort",
+        "HostPort",
+        "LoadBalancer"
+      ]
+    },
+    "port": {
+      "type": "number"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "tlsSecret": {
+      "type": "string"
+    }
+  }
+}
